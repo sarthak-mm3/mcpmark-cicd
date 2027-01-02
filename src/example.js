@@ -1,2 +1,1 @@
-var foo = "bar"
-console.log(foo)
+const foo = 'bar';
